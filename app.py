@@ -1,3 +1,4 @@
+# Telefon Rehberi API - Flask Uygulaması
 from flask import Flask, jsonify, request
 from data import kisi_listesi
 
