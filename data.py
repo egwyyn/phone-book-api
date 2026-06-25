@@ -1,3 +1,4 @@
+# Telefon rehberi örnek verileri
 kisi_listesi = [
     {"isim": "Ahmet",   "soyisim": "Yılmaz",  "telefon": "0532 111 22 33", "sehir": "İstanbul"},
     {"isim": "Ayşe",    "soyisim": "Kaya",     "telefon": "0533 222 33 44", "sehir": "Ankara"},
